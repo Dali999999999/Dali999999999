@@ -2,7 +2,7 @@
 
 Diplômé en **Réseaux et Génie Logiciel (BAC+3)** (PIGIER-Bénin, Cotonou), je conçois des logiciels fiables : **interfaces web** (React, Next.js, TypeScript), **applications multiplateformes** (Flutter), **API REST** et **modules système** (C/C++).
 
-📍 **Cotonou, Bénin** · 🌐 **[Portfolio](https://portfolio-phi-liard-90.vercel.app)** · 📧 **dalinigba@gmail.com** · 📱 **+229 01 66 70 79 98**
+📍 **Cotonou, Bénin** · 🌐 **[Portfolio](https://dalini-gbaguidi.vercel.app)** · 📧 **dalinigba@gmail.com** · 📱 **+229 01 66 70 79 98**
 
 ---
 
